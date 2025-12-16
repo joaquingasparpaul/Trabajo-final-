@@ -1,0 +1,65 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Alan Horton</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <nav>
+        <ul>
+            <li><a href="#perfil">Perfil</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección Perfil -->
+    <section id="perfil">
+        
+        <h1>Alan Horton</h1>
+        <p>Desarrollador Web</p>
+
+        <button onclick="mostrarInfo()">Ver información personal</button>
+        <div id="info-personal" class="oculto">
+            <p><strong>Fecha de nacimiento:</strong> 07/05/1958</p>
+            <p><strong>Dirección:</strong> 3267 E North St</p>
+        </div>
+    </section>
+
+    <!-- Sección Experiencia -->
+    <section id="experiencia">
+        <h2>Experiencia</h2>
+        <ul>
+            <li>Desarrollador Frontend Junior</li>
+            <li>Soporte técnico</li>
+            <li>Administrador de sistemas</li>
+        </ul>
+    </section>
+
+    <!-- Sección Habilidades -->
+    <section id="habilidades">
+        <h2>Habilidades</h2>
+        <ul>
+            <li>HTML y CSS</li>
+            <li>JavaScript</li>
+            <li>Trabajo en equipo</li>
+            <li>Resolución de problemas</li>
+        </ul>
+
+        <button id="btn-habilidades">Mostrar nivel de habilidades</button>
+        <p id="detalle-habilidades"></p>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Email: alan.horton@example.com</p>
+        <p>Teléfono: (420) 819-9223</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
